@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RISHI.OS — Where code becomes atmosphere.</title>
+<meta name="description" content="A five-chapter night walk through a builder's landscape. Rishi Kumar Shaw — creative developer, AI engineer, and the intelligent systems that live between code and imagination.">
+<meta name="author" content="Rishi Kumar Shaw">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RISHI.OS — Where code becomes atmosphere.">
+<meta property="og:description" content="A five-chapter night walk through a builder's landscape. Rishi Kumar Shaw — creative developer, AI engineer, and the intelligent systems that live between code and imagination.">
+<meta property="og:url" content="https://rishi-os.example/">
+<!-- TODO: point the canonical URL at the real deployment domain once it exists -->
+<link rel="canonical" href="https://rishi-os.example/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' fill='%2305070a'/%3E%3Cpath d='M7 7h30M7 37h30' stroke='%23dfe7e0' stroke-width='1.4'/%3E%3Cpath d='M7 7v30M37 7v30' stroke='%23dfe7e0' stroke-width='1.4' opacity='.55'/%3E%3Ccircle cx='22' cy='22' r='9.2' fill='none' stroke='%23ff7a3d' stroke-width='1.4'/%3E%3Ccircle cx='22' cy='22' r='2.4' fill='%23ff7a3d'/%3E%3C/svg%3E">
+<style>
+  /* design system + layout live in src/styles.css (imported by main.js) */
+</style>
+</head>
+<body data-theme="night">
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="vignette"></div>
+<div id="grain"></div>
+<div class="cur-dot" id="cursor" aria-hidden="true"></div>
+
+<!-- ============================================================ preloader -->
+<div id="pre" role="status" aria-label="Loading">
+  <div class="pre-in">
+    <div class="pre-tx mono">INITIALIZING</div>
+    <div class="pre-bar"><i id="pre-fill"></i></div>
+    <div class="pre-meta mono">
+      <span id="pre-job">Assembling the environment</span>
+      <b><span id="pre-pct">0</span>%</b>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ nav -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top" data-cursor aria-label="RISHI.OS — back to start">
+    <span class="brand-tx"><b>RISHI.OS</b><i>CREATIVE DEVELOPER · AI ENGINEER</i></span>
+  </a>
+  <nav class="nav-links" id="navlinks" aria-label="Chapters">
+    <a class="nav-link" href="#developer" data-cursor><span>Developer</span><span class="alt">02 · SYS</span></a>
+    <a class="nav-link" href="#work" data-cursor><span>Work</span><span class="alt">03 · BUILD</span></a>
+    <a class="nav-link" href="#experiments" data-cursor><span>Experiments</span><span class="alt">04 · LAB</span></a>
+    <a class="nav-link" href="#contact" data-cursor><span>Contact</span><span class="alt">05 · EXIT</span></a>
+  </nav>
+  <button class="nav-burger" aria-label="Menu" aria-controls="navlinks" aria-expanded="false" data-cursor><i></i><i></i></button>
+</header>
+
+<div class="page" id="top">
+
+<!-- ============================================================ hero -->
+<section class="hero" id="hero" data-cam="0">
+  <div class="hero-top">
+    <div class="eyebrow" data-rv="fade"><span class="dot"></span> Chapter 01 — Arrival</div>
+    <h1 class="display h-hero">
+      <span class="mask-line"><span>Where code</span></span>
+      <span class="mask-line"><span>becomes</span></span>
+      <span class="mask-line"><span>atmosphere.</span></span>
+    </h1>
+    <p class="hero-sub body" data-rv="up">Rishi Kumar Shaw — creative developer &amp; AI engineer.
+      I build intelligent systems and the interfaces that make them feel alive.</p>
+  </div>
+
+  <div class="hero-spacer"></div>
+
+  <div class="hero-foot">
+    <div class="hero-cue" data-rv="fade"><span>Scroll to enter</span><span class="track"><i></i></span></div>
+    <div class="chapters" id="chips">
+      <div class="chip" data-chip="1" data-rv="up" data-cursor tabindex="0">
+        <span class="num">02</span>
+        <span class="tx"><b>The Developer</b><p>Systems, tools, and a way of thinking about machines.</p></span>
+      </div>
+      <div class="chip" data-chip="2" data-rv="up" data-cursor tabindex="0">
+        <span class="num">03</span>
+        <span class="tx"><b>The Work</b><p>Projects as environments, not cards.</p></span>
+      </div>
+      <div class="chip" data-chip="3" data-rv="up" data-cursor tabindex="0">
+        <span class="num">04</span>
+        <span class="tx"><b>Experiments</b><p>The lab, always open.</p></span>
+      </div>
+      <div class="chip" data-chip="4" data-rv="up" data-cursor tabindex="0">
+        <span class="num">05</span>
+        <span class="tx"><b>Contact</b><p>The exit is a door.</p></span>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="hero-side" data-rv="up" aria-hidden="true"><span class="v">RISHI.OS</span></div>
+</section>
+
+<!-- ============================================================ chapter II -->
+<section class="sec" id="developer" data-cam="1">
+  <div class="fg" data-fg="developer" aria-hidden="true">
+    <span class="fg-el fg-slab" data-fg-in="left"></span>
+    <span class="fg-el fg-grass" data-fg-in="up"></span>
+  </div>
+  <div class="sec-head" data-rv="fade">
+    <span class="k"><b>02</b> — The Developer</span><span class="rule"></span><span class="k mono">WHO / 02</span>
+  </div>
+  <div class="dev-grid">
+    <h2 class="display h-sec" data-rv="up">Between code and imagination.</h2>
+    <div class="dev-copy">
+      <p class="lead" data-rv="up">I work where software stops being a product and starts being a
+        presence — full-stack systems, computer vision, real-time interfaces, and the quiet craft
+        of making machines feel seen.</p>
+      <p class="body" data-rv="up">JavaScript and Python anchor the stack. React and Node carry the web;
+        OpenCV and MediaPipe give it eyes; Three.js gives it somewhere to stand. Whatever it takes to
+        ship the thing, I build it.</p>
+    </div>
+  </div>
+  <div class="stack" id="stack" data-rv="fade">
+    <span class="stack-lab mono">TOOLS —</span>
+    <span class="stack-tags mono" id="stack-tags"></span>
+  </div>
+  <div class="dev-stats" data-rv="up">
+    <div><b>05</b><span>Chapters</span></div>
+    <div><b>14</b><span>Tools</span></div>
+    <div><b>03</b><span>Shipped projects</span></div>
+    <div><b>∞</b><span>Curiosity</span></div>
+  </div>
+</section>
+
+<!-- ============================================================ chapter III -->
+<section class="sec" id="work" data-cam="2">
+  <div class="fg" data-fg="work" aria-hidden="true">
+    <span class="fg-el fg-bough" data-fg-in="right"></span>
+    <span class="fg-el fg-slab" data-fg-in="left"></span>
+  </div>
+  <div class="sec-head" data-rv="fade">
+    <span class="k"><b>03</b> — The Work</span><span class="rule"></span><span class="k mono">BUILD / 03</span>
+  </div>
+  <div class="work-head">
+    <h2 class="display h-sec" data-rv="up">Projects are places, not cards.</h2>
+    <p class="body-lg" data-rv="up">Walk into each one. The frame you see is a live window into its
+      own corner of the world — rendered, breathing, real.</p>
+  </div>
+  <div class="cards" id="cards"><!-- project cards injected from data --></div>
+</section>
+
+<!-- ============================================================ chapter IV -->
+<section class="sec" id="experiments" data-cam="3">
+  <div class="fg" data-fg="experiments" aria-hidden="true">
+    <span class="fg-el fg-ruins" data-fg-in="left"></span>
+    <span class="fg-el fg-grass" data-fg-in="up"></span>
+  </div>
+  <div class="sec-head" data-rv="fade">
+    <span class="k"><b>04</b> — Experiments</span><span class="rule"></span><span class="k mono">LAB / 04</span>
+  </div>
+  <div class="lab-head">
+    <h2 class="display h-sec" data-rv="up">The lab stays open.</h2>
+    <p class="body-lg" data-rv="up">Beyond shipped products — the things I build when nobody is
+      watching, because the questions are worth it.</p>
+  </div>
+  <div class="lab" id="lab"><!-- experiment rows injected from data --></div>
+</section>
+
+<!-- ============================================================ chapter V -->
+<section class="sec fin" id="contact" data-cam="4">
+  <div class="fg" data-fg="contact" aria-hidden="true">
+    <span class="fg-el fg-hill" data-fg-in="up"></span>
+    <span class="fg-el fg-grass" data-fg-in="up"></span>
+  </div>
+  <div class="eyebrow" data-rv="fade">Chapter 05 — The Exit</div>
+  <h2 class="display" data-rv="up">
+    <span class="mask-line"><span>Let's build</span></span>
+    <span class="mask-line"><span>something</span></span>
+    <span class="mask-line"><span>impossible.</span></span>
+  </h2>
+  <p class="body-lg" data-rv="up">The walk ends here, and this is the door. If you're building
+    something strange and real — a system, a vision, an interface with a pulse — I want to hear about it.</p>
+  <div class="door" data-rv="up">
+    <a class="door-link" href="https://github.com/Rishi-Dev-pro" target="_blank" rel="noopener" data-cursor>
+      <span class="mono">GitHub</span><span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+    </a>
+    <a class="door-link" href="https://www.linkedin.com/in/rishi-shaw-389800389/" target="_blank" rel="noopener" data-cursor>
+      <span class="mono">LinkedIn</span><span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+    </a>
+    <a class="door-link" href="mailto:rishishaw23022006@gmail.com" data-cursor>
+      <span class="mono">Email</span><span class="ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+    </a>
+  </div>
+  <a class="cta" href="#top" data-rv="fade" data-cursor>
+    <i></i><span>Restart the walk</span>
+    <svg viewBox="0 0 14 14" fill="none" width="13" height="13" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg>
+  </a>
+</section>
+
+<!-- ============================================================ footer -->
+<footer class="foot" data-cam="5">
+  <div class="fg" data-fg="foot" aria-hidden="true">
+    <span class="fg-el fg-grass" data-fg-in="up"></span>
+    <span class="fg-el fg-slab" data-fg-in="up"></span>
+  </div>
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <p>A five-chapter night walk through a builder's landscape — rendered live in WebGL.
+        Every structure, light, and particle is generated at runtime. No templates. No photos.</p>
+    </div>
+    <div><h4>Chapters</h4><ul>
+      <li><a href="#developer" data-cursor>The Developer</a></li>
+      <li><a href="#work" data-cursor>The Work</a></li>
+      <li><a href="#experiments" data-cursor>Experiments</a></li>
+      <li><a href="#contact" data-cursor>Contact</a></li>
+    </ul></div>
+    <div><h4>Focus</h4><ul>
+      <li><a href="#experiments" data-cursor>Computer vision</a></li>
+      <li><a href="#experiments" data-cursor>AI companions</a></li>
+      <li><a href="#experiments" data-cursor>Gesture interfaces</a></li>
+      <li><a href="#experiments" data-cursor>Real-time systems</a></li>
+    </ul></div>
+    <div><h4>Elsewhere</h4><ul>
+      <li><a href="https://github.com/Rishi-Dev-pro" target="_blank" rel="noopener" data-cursor>GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/rishi-shaw-389800389/" target="_blank" rel="noopener" data-cursor>LinkedIn</a></li>
+      <li><a href="mailto:rishishaw23022006@gmail.com" data-cursor>Email</a></li>
+    </ul></div>
+  </div>
+  <div class="foot-base mono">
+    <span>© 2026 Rishi Kumar Shaw</span>
+    <span>built from zero · rendered live</span>
+    <span>WebGL · Three.js · No templates</span>
+  </div>
+</footer>
+
+</div><!-- /.page -->
+
+<!-- The active chapter's near plane is parked here, above the layout -->
+<div id="fg-sky" aria-hidden="true"></div>
+
+<div class="rail" id="rail" aria-label="Chapters"></div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

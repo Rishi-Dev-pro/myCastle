@@ -1,0 +1,75 @@
+# ---------------------------------------------------------------- dependencies
+node_modules/
+
+# ---------------------------------------------------------------- build output
+dist/
+dist-ssr/
+build/
+coverage/
+*.local
+
+# ---------------------------------------------------------------- environment + secrets
+# never commit env files, keys, keystores, or credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+
+# ---------------------------------------------------------------- logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+
+# ---------------------------------------------------------------- caches
+.cache/
+.npm/
+.yarn/
+.pnpm-store/
+.eslintcache
+.vite/
+.history/
+
+# ---------------------------------------------------------------- OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------------------------------------------------------------- editor / IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+*.swp
+*.swo
+.tmp/
+
+# ---------------------------------------------------------------- Freebuff agent workspace
+.freebuff/
+
+# ---------------------------------------------------------------- project-local reference + QA artifacts
+_reference/
+qa-shots/
